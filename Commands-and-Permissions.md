@@ -1,0 +1,1 @@
+Both the command label and permission is just `infiplace`. Give your users the permission `infiplace` and they can run the command `/infiplace` and build away.
